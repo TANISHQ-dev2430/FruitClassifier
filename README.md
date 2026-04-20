@@ -64,9 +64,9 @@ python -m venv .venv
 ```powershell
 cd backend
 pip install -r requirements.txt
-# If you plan to use ultralytics YOLOv8, install it (example):
-pip install ultralytics
 ```
+
+The backend YOLO live-detection path uses `ultralytics`, and it is included in `backend/requirements.txt`.
 
 3. Place the model files into `backend/models/`.
 
