@@ -120,7 +120,7 @@ Notes and troubleshooting
 -------------------------
 - If the YOLO endpoint returns empty detections, check server logs to verify the YOLO model loaded successfully. The backend attempts to load YOLO using the `ultralytics` package (if installed) or falls back to `torch.hub` for YOLOv5.
 - If using GPU acceleration, ensure PyTorch is installed with the matching CUDA version. The backend will automatically use CUDA if available.
-- Cross-origin requests: the backend enables CORS for local development. In production, restrict `allow_origins` in `backend/app.py`.
+- Cross-origin   requests: the backend enables CORS for local development. In production, restrict `allow_origins` in `backend/app.py`.
 
 Contributing and next steps
 ---------------------------
